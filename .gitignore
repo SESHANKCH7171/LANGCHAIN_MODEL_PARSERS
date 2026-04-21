@@ -1,0 +1,47 @@
+# ==============================================================
+# .gitignore — LangChain LLM Application Development
+# ==============================================================
+
+# --- Secrets & Environment ---
+.env
+*.env
+!.env.example          # Always allow the example template
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# --- Virtual Environments ---
+venv/
+env/
+.venv/
+ENV/
+nlp/
+*.egg-info/
+dist/
+build/
+
+# --- Jupyter Notebook Checkpoints ---
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# --- IDE & Editor Files ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- Logs & Temporary Files ---
+*.log
+*.tmp
+*.bak
+
+# --- OS Files ---
+desktop.ini
